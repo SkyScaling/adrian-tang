@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Adrian Tang | FinanceBridges</title>
+<meta name="description" content="Adrian Tang is a licensed life insurance advisor serving families across British Columbia.">
+<meta name="theme-color" content="#F4F8F5">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="https://storage.googleapis.com/msgsndr/YD07511ANI6LBQQguuTM/media/6764d80563c0fec34cd9d5b3.svg">
+<link rel="apple-touch-icon" href="https://storage.googleapis.com/msgsndr/YD07511ANI6LBQQguuTM/media/6764d80563c0fec34cd9d5b3.svg">
+
+<!-- ================= CONFIG: EDIT THESE ================= -->
+<script>
+  window.FB_CONFIG = {
+    LOGO_URL: "logo.svg",
+    BACK_URL: "booking.html",   /* where the "back" link goes. Leave "" to hide it. */
+
+    ADVISOR_NAME: "Adrian Tang",
+    ADVISOR_TITLE: "Licensed Life Insurance Advisor",
+    ADVISOR_PROOF: "Licensed in British Columbia  ·  Top Policies Sold, Equitable Life  ·  Independent advisor",
+
+    /* Headshot. Leave "" and the page lays out cleanly without one. */
+    SHOW_ADVISOR_PHOTO: false,
+    ADVISOR_PHOTO: ""
+  };
+</script>
+<!-- ===================================================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4F8F5;--panel:#FFFFFF;--panel-2:#EDF4EF;--border:rgba(13,42,28,0.10);--border-strong:rgba(13,42,28,0.20);--accent:#12A150;--accent-2:#1FBF66;--accent-d:#0E8543;--accent-tint:rgba(18,161,80,0.10);--accent-glow:rgba(18,161,80,0.32);--text:#0C1F16;--text-2:#48594F;--text-3:#7C8A81;--radius:16px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+  h1,h2,h3{font-family:'Poppins',sans-serif}
+  .bg-grid,.bg-glow{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .bg-grid{background-image:linear-gradient(rgba(13,42,28,0.045) 1px,transparent 1px),linear-gradient(90deg,rgba(13,42,28,0.045) 1px,transparent 1px);background-size:54px 54px;-webkit-mask-image:radial-gradient(ellipse 95% 65% at 50% 0%,#000 25%,transparent 78%);mask-image:radial-gradient(ellipse 95% 65% at 50% 0%,#000 25%,transparent 78%)}
+  .bg-glow{background:radial-gradient(620px 420px at 18% 6%,rgba(18,161,80,0.14),transparent 68%),radial-gradient(620px 520px at 84% 96%,rgba(18,161,80,0.10),transparent 70%)}
+  .wrap{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:0 22px 70px}
+  header{position:relative;z-index:1;width:100%;border-bottom:1px solid var(--border)}
+  .hdr-inner{max-width:1080px;margin:0 auto;padding:18px clamp(20px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Poppins';font-weight:800;font-size:18px;letter-spacing:-0.02em;min-width:0}
+  .logo img{height:33px;width:auto;max-width:100%;display:block}.logo .fb{display:none;color:var(--text)}
+  .pill{font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent-d);border:1px solid var(--border-strong);background:var(--accent-tint);padding:8px 15px;border-radius:999px;white-space:nowrap;flex:none}
+
+  .eyebrow{text-align:center;color:var(--accent);font-family:'Poppins';font-weight:700;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;margin:52px 0 18px}
+  h1.hero{font-family:'Poppins';font-weight:800;text-align:center;font-size:clamp(32px,5.6vw,48px);line-height:1.06;letter-spacing:-0.03em}
+  h1.hero .a{color:var(--accent)}
+  .role{text-align:center;font-family:'Poppins';font-weight:700;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-d);margin-top:14px}
+  .proof{text-align:center;color:var(--text-3);font-size:14px;line-height:1.6;margin:12px auto 0;max-width:600px}
+
+  .shot{display:block;width:132px;height:132px;object-fit:cover;border-radius:50%;border:3px solid var(--panel);margin:34px auto 0;box-shadow:0 18px 44px -22px rgba(13,42,28,0.45)}
+
+  .doc{border:1px solid var(--border-strong);background:linear-gradient(180deg,var(--panel-2),var(--panel));border-radius:24px;padding:clamp(30px,4vw,48px) clamp(24px,3.4vw,46px);margin-top:38px;box-shadow:0 20px 60px -34px rgba(13,42,28,0.18)}
+  .doc p{color:var(--text-2);font-size:15.5px;line-height:1.78}
+  .doc p + p{margin-top:18px}
+  .doc b{color:var(--text);font-weight:600}
+
+  .back{display:flex;justify-content:center;margin-top:34px}
+  .back a{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;font-family:'Poppins';font-weight:700;font-size:15px;text-decoration:none;padding:15px 26px;border-radius:999px;box-shadow:0 16px 38px -14px var(--accent-glow);transition:background .16s,transform .16s}
+  .back a:hover{background:var(--accent-d);transform:translateY(-1px)}
+  .back svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+  footer{text-align:center;color:var(--text-3);font-size:12.5px;padding:44px 0 0;border-top:1px solid var(--border);margin-top:58px;line-height:1.7}
+  footer a{color:var(--text-2);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+
+  @media (max-width:700px){
+    .hdr-inner{padding-top:21px;padding-bottom:21px}
+    .logo img{height:27px}
+    .pill{font-size:10px;letter-spacing:0.12em;padding:7px 12px}
+    .eyebrow{margin:40px 0 14px}
+    .doc{margin-top:28px;border-radius:18px}
+    .shot{width:112px;height:112px;margin-top:28px}
+    footer{padding-top:36px;margin-top:40px}
+  }
+</style>
+</head>
+<body>
+<div class="bg-grid"></div><div class="bg-glow"></div>
+
+<header><div class="hdr-inner">
+  <div class="logo"><img id="logo" alt="FinanceBridges" src=""><span class="fb">FinanceBridges</span></div>
+  <span class="pill">About</span>
+</div></header>
+
+<div class="wrap">
+
+  <div class="eyebrow">&lt; Who you'll be talking to &gt;</div>
+  <h1 class="hero" id="a-name">Adrian Tang</h1>
+  <div class="role" id="a-role">Licensed Life Insurance Advisor</div>
+  <div class="proof" id="a-proof"></div>
+
+  <img class="shot" id="a-photo" alt="" style="display:none">
+
+  <div class="doc">
+    <p>Hi, I'm Adrian. I work with <b>families across British Columbia</b> who want to know that if something happened to them, the people they love would still be okay.</p>
+
+    <p>That's really the whole job. Most of the parents I talk to have been meaning to sort this out for years. They know they should have life insurance, or more of it than they've got, and it keeps sliding down the list because it's uncomfortable to think about and nobody has ever explained it to them in plain language. So it waits. My job is to make this take <b>fifteen minutes instead of another three years</b>.</p>
+
+    <p>I've been doing this for two years, and in my first year <b>Equitable Life gave me their Top Policies Sold award</b>. I'm not telling you that to brag about a plaque. I'm telling you because it means a lot of families sat down with me, asked their hard questions, and decided they trusted me with this. That's the part I'm actually proud of.</p>
+
+    <p>Outside of work I train <b>MMA and Brazilian Jiu-Jitsu</b>, which has taught me more about humility than anything else I've done. You only get better by showing up, staying calm when things get uncomfortable, and being honest about what you don't know yet. I try to bring the same thing here. My faith shapes it too: do the right thing, take responsibility, and think in decades instead of quarters.</p>
+
+    <p>Here's exactly what I'll do on our call. I'll ask about your family, what's left on your mortgage, and what you already have through work. Then I'll shop the Canadian market and show you <b>real numbers from real companies</b>. If it turns out you already have enough, I'll tell you that and you can get on with your day.</p>
+
+    <p>Looking forward to talking. <b>No pressure, no obligation, and no jargon.</b> Just a clear picture of where you stand and what your options are.</p>
+  </div>
+
+  <div class="back" id="back-wrap">
+    <a id="back-link" href="booking.html">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Back to booking
+    </a>
+  </div>
+
+  <footer>
+    <div>FinanceBridges &nbsp;&middot;&nbsp; <a href="mailto:info@financebridges.com">info@financebridges.com</a></div>
+    <div style="margin-top:10px">Life insurance for British Columbia families &#127809;</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var C = window.FB_CONFIG || {};
+
+  var logo=document.getElementById('logo');
+  if(C.LOGO_URL){ logo.src=C.LOGO_URL; }
+  logo.onerror=function(){ logo.style.display='none'; document.querySelector('.logo .fb').style.display='inline-block'; };
+  if(!C.LOGO_URL){ logo.onerror(); }
+
+  function put(id,val){ var el=document.getElementById(id); if(!el) return; if(val){ el.textContent=val; } else { el.style.display='none'; } }
+  put('a-name',  C.ADVISOR_NAME);
+  put('a-role',  C.ADVISOR_TITLE);
+  put('a-proof', C.ADVISOR_PROOF);
+
+  if(C.SHOW_ADVISOR_PHOTO && C.ADVISOR_PHOTO){
+    var ph=document.getElementById('a-photo');
+    ph.onerror=function(){ ph.style.display='none'; };
+    ph.src=C.ADVISOR_PHOTO; ph.style.display='block';
+  }
+
+  if(C.BACK_URL){ document.getElementById('back-link').href=C.BACK_URL; }
+  else { document.getElementById('back-wrap').remove(); }
+})();
+</script>
+</body>
+</html>
